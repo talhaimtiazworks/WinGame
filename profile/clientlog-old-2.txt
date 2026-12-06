@@ -1,0 +1,132 @@
+######## start logging: 20261206_14.57.42
+parsing commandline argument 1: "--home=profile"
+Using home directory: profile\
+parsing commandline argument 2: "--init"
+writing to file: profile\clientlog.txt
+init: sdl (2.0.14)
+SDL: compiled version 2.0.14, linked version 2.0.12
+init: net (1.3.6)
+init: world (1302)
+init: video: sdl
+init: video: mode
+init: video: misc
+init: gl
+Renderer: AMD Radeon(TM) Graphics (ATI Technologies Inc.)
+Driver: 4.6.0 Compatibility Profile Context 23.19.260413
+init: console
+init: sound
+Audio devices: OpenAL Soft
+Sound: OpenAL Soft / OpenAL Soft (OpenAL Community)
+Driver: 1.1 ALSOFT 1.17.2
+init: cfg
+could not read "config/favourites.cfg"
+init: models
+init: docs
+init: localconnect
+own IP: 0.0.0.0, censored own IP: 0.0.0.0, --, clock offset -499041 hours -57 minutes
+auth challenge: SERVINFOCHALLENGE<(0) cn: 0 c: 0.0.0.0 (--) s: 0.0.0.0:0 3b6a27bcceb6a42d62a3a8d02a6f0d73653215771de243a63ac048a18b59da29 st: 0 ct: 29942517 (-1973899507)>
+init: mainloop
+could not read "private/authprivate.cfg"
+successfully pinged 0 media servers, 0 failures, 0 disabled
+read map packages\maps\official\ac_desert3.cgz rev 21 (7 milliseconds)
+Desert3 by Nieb
+loaded textures (392 milliseconds)
+loaded mapmodels (474 milliseconds)
+loaded mapsounds (268 milliseconds)
+game mode is "TDM"
+starting botmatch..
+unarmed called a vote: load map ac_arabian in mode BTSURV
+vote passed
+read map packages\maps\official\ac_arabian.cgz rev 55 (5 milliseconds)
+ac_arabian by jiba
+loaded textures (183 milliseconds)
+loaded mapmodels (237 milliseconds)
+loaded mapsounds (25 milliseconds)
+Waypoints for map ac_arabian loaded
+game mode is "BTSURV"
+Bot Team Survivor: Conserve your precious life, destroy the enemy A.I. team! Once all your enemies are dead, the round restarts.
+time remaining: 15 minutes
+Reading bot_skill.cfg file... 
+done
+Bot connected: todesgurke
+Bot connected: TinCan-Sam
+Bot connected: trm
+Bot connected: Honey_Bunny
+Bot connected: Heineken
+Bot connected: ILikeCheese
+Bot connected: ThE_MarD
+Bot connected: Koff
+Bot connected: XP|TheNameless
+Bot connected: Johnny_Crash
+Bot connected: Aristotles
+Bot connected: Dragon
+Bot connected: kiki
+Bot connected: stefanhendriks
+Bot connected: 0x0DEFACED
+Bot connected: Rushing_Russian
+Bot connected: Lapin_Kulta
+Bot connected: Hell
+Bot connected: Bluesman
+Bot connected: Dodging_Bullet
+Bot connected: Joe_Blow
+Bot connected: Dumbstruck
+Bot connected: where_am_i
+Bot connected: Eek
+Bot connected: Staropramen
+Bot connected: !!!BUY_NOW!!!
+Bot connected: chibby
+Bot connected: Maleficus
+Bot connected: MrJoe
+Bot connected: zaiBan
+Bot connected: Tomahawk
+new round starting... fight!
+chibby shredded todesgurke
+Bluesman peppered Honey_Bunny
+Bluesman peppered stefanhendriks
+0x0DEFACED busted Tomahawk
+Dodging_Bullet peppered 0x0DEFACED
+kiki busted where_am_i
+you were busted by Eek
+the round is over! next round in 5 seconds...
+team CLA has won the round!
+ThE_MarD picked off Eek
+kiki busted Bluesman
+Johnny_Crash sprayed Dodging_Bullet
+new round starting... fight!
+writing to file: profile\config\init.cfg
+writing to file: profile\config\servers.cfg
+writing to file: profile\config\saved.cfg
+writing to file: profile\config\history
+writing to file: profile\config\mapmodelattributes.cfg
+writing to file: profile\private\entropy.dat
+bot todesgurke disconnected
+bot TinCan-Sam disconnected
+bot trm disconnected
+bot Honey_Bunny disconnected
+bot Heineken disconnected
+bot ILikeCheese disconnected
+bot ThE_MarD disconnected
+bot Koff disconnected
+bot XP|TheNameless disconnected
+bot Johnny_Crash disconnected
+bot Aristotles disconnected
+bot Dragon disconnected
+bot kiki disconnected
+bot stefanhendriks disconnected
+bot 0x0DEFACED disconnected
+bot Rushing_Russian disconnected
+bot Lapin_Kulta disconnected
+bot Hell disconnected
+bot Bluesman disconnected
+bot Dodging_Bullet disconnected
+bot Joe_Blow disconnected
+bot Dumbstruck disconnected
+bot where_am_i disconnected
+bot Eek disconnected
+bot Staropramen disconnected
+bot !!!BUY_NOW!!! disconnected
+bot chibby disconnected
+bot Maleficus disconnected
+bot MrJoe disconnected
+bot zaiBan disconnected
+bot Tomahawk disconnected
